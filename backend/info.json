@@ -1,0 +1,27 @@
+{
+"plate_1.jpeg": {
+"modelo": "Modelo da Placa-Mãe 1",
+"marca": "Marca X",
+"detalhes": "Detalhes específicos da Placa 1."
+},
+"plate_2.jpeg": {
+"modelo": "Modelo da Placa-Mãe 2",
+"marca": "Marca Y",
+"detalhes": "Detalhes específicos da Placa 2."
+},
+"plate_3.jpeg": {
+"modelo": "Modelo da Placa-Mãe 3",
+"marca": "Marca Z",
+"detalhes": "Detalhes específicos da Placa 3."
+},
+"plate_4.jpeg": {
+"modelo": "Modelo da Placa-Mãe 4",
+"marca": "Marca W",
+"detalhes": "Detalhes específicos da Placa 4."
+},
+"plate_5.jpeg": {
+"modelo": "Modelo da Placa-Mãe 5",
+"marca": "Marca V",
+"detalhes": "Detalhes específicos da Placa 5."
+}
+}

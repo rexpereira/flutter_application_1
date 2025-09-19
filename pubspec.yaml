@@ -1,0 +1,30 @@
+name: motherboard_analyzer
+description: A demo app Flutter para detectar placas-mãe via câmera e TFLite
+publish_to: "none"
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^11.3.1
+  # Camera para capturar imagens em tempo real
+  camera: ^0.11.0
+
+  # TensorFlow Lite (versão mais recente compatível com AGP 8+)
+  tflite_flutter: ^0.11.0
+  http: ^1.5.0
+  image_picker: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets: modelo TFLite
+  assets:
+  - assets/model/
