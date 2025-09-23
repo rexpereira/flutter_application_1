@@ -25,7 +25,7 @@ class _AnalysisScreenState extends State<AnalysisScreen> {
 
   Future<void> _analyzeImage() async {
     // Altere o IP para o seu endereço de servidor.
-    final url = Uri.parse('http://192.168.15.4:8000/analyze-image/');
+    final url = Uri.parse('http://5.161.71.95:9035/analyze-image/');
 
     try {
       var request = http.MultipartRequest('POST', url);

@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class ApiService {
-  final String baseUrl = 'http://192.168.15.4:8000';
+  final String baseUrl = 'http://5.161.71.95:9035';
 
   Future<Map<String, dynamic>> analyzeImage(String imagePath) async {
     var request = http.MultipartRequest('POST', Uri.parse('$baseUrl/analyze'));
